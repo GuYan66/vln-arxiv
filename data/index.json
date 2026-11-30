@@ -1799,7 +1799,52 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-11-26.json"
+    },
+    "2611.37888": {
+      "arxiv_id": "2611.37888",
+      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+      "date": "2026-11-30",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-11-30.json"
+    },
+    "2611.37434": {
+      "arxiv_id": "2611.37434",
+      "title": "What to Reinforce: Long-Horizon Value-Guided Preference Optimization for Test-Time Adaptation in Vision-Language Navigation",
+      "date": "2026-11-30",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-11-30.json"
+    },
+    "2611.36834": {
+      "arxiv_id": "2611.36834",
+      "title": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+      "date": "2026-11-30",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-11-30.json"
+    },
+    "2611.36423": {
+      "arxiv_id": "2611.36423",
+      "title": "Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN",
+      "date": "2026-11-30",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-11-30.json"
+    },
+    "2611.35950": {
+      "arxiv_id": "2611.35950",
+      "title": "RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation",
+      "date": "2026-11-30",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-11-30.json"
     }
   },
-  "last_updated": "2026-11-29T07:27:34.561844+00:00"
+  "last_updated": "2026-11-30T08:32:29.555737+00:00"
 }
