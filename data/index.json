@@ -1844,7 +1844,88 @@
       "is_uav_vln": false,
       "primary_category": "cs.CV",
       "path": "papers/papers-2026-11-30.json"
+    },
+    "2611.41729": {
+      "arxiv_id": "2611.41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.41535": {
+      "arxiv_id": "2611.41535",
+      "title": "ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.39655": {
+      "arxiv_id": "2611.39655",
+      "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.39376": {
+      "arxiv_id": "2611.39376",
+      "title": "Alt-UAV: Altitude-Aware Agent for UAV Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.39306": {
+      "arxiv_id": "2611.39306",
+      "title": "RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.39103": {
+      "arxiv_id": "2611.39103",
+      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.38940": {
+      "arxiv_id": "2611.38940",
+      "title": "MaRSNav: Context-Aware Spatial Memory Retrieval and Revisable Task State for Continuous Vision-and-Language Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.38857": {
+      "arxiv_id": "2611.38857",
+      "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
+    },
+    "2611.38696": {
+      "arxiv_id": "2611.38696",
+      "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+      "date": "2026-12-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-01.json"
     }
   },
-  "last_updated": "2026-11-30T08:32:29.555737+00:00"
+  "last_updated": "2026-12-01T16:22:45.017174+00:00"
 }
