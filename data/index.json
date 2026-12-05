@@ -1979,7 +1979,70 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-02.json"
+    },
+    "2612.05553": {
+      "arxiv_id": "2612.05553",
+      "title": "World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.05398": {
+      "arxiv_id": "2612.05398",
+      "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.04110": {
+      "arxiv_id": "2612.04110",
+      "title": "SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.03878": {
+      "arxiv_id": "2612.03878",
+      "title": "SURE: Dual-Source Uncertainty-Aware Historical Memory for Aerial Vision-Language Navigation",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.03100": {
+      "arxiv_id": "2612.03100",
+      "title": "WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.03001": {
+      "arxiv_id": "2612.03001",
+      "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.02981": {
+      "arxiv_id": "2612.02981",
+      "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+      "date": "2026-12-05",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-05.json"
     }
   },
-  "last_updated": "2026-12-02T21:45:44.619210+00:00"
+  "last_updated": "2026-12-05T08:00:19.135173+00:00"
 }
