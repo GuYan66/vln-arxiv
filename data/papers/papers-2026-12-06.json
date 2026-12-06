@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-06",
+  "categories": [
+    "cs.CV",
+    "cs.RO",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "query": "(cat:cs.CV OR cat:cs.RO OR cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.MA) AND (abs:\"vision-language navigation\" OR ti:\"vision-language navigation\" OR abs:\"vision and language navigation\" OR ti:\"vision and language navigation\" OR abs:\"vision-and-language navigation\" OR ti:\"vision-and-language navigation\" OR abs:VLN OR ti:VLN OR abs:\"aerial vision-language\" OR ti:\"aerial vision-language\" OR abs:\"aerial navigation\" OR ti:\"aerial navigation\" OR abs:\"drone navigation\" OR ti:\"drone navigation\" OR abs:\"UAV navigation\" OR ti:\"UAV navigation\" OR abs:\"UAV vision-language\" OR ti:\"UAV vision-language\" OR abs:\"embodied navigation\" OR ti:\"embodied navigation\" OR abs:\"language grounded navigation\" OR ti:\"language grounded navigation\" OR abs:\"instruction following navigation\" OR ti:\"instruction following navigation\" OR abs:\"navigation instruction\" OR ti:\"navigation instruction\" OR abs:AerialVLN OR ti:AerialVLN OR abs:CityNav OR ti:CityNav)",
+  "papers": [
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:48:05.800367+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b12186ee90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.05553",
+      "title": "World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds",
+      "authors": [
+        "Haifei Liu",
+        "Peiyao Zhao",
+        "Shuhan Guo",
+        "Yaqing Wang"
+      ],
+      "abstract": "What if an embodied agent could inspect the world it has explored, rather than reconstructing its layout mentally from scattered observations? We investigate this possibility through World as Interface: exposing a persistent, reconstructed 3D world as a space that pretrained frontier agents can actively inspect and act upon. This shifts part of the burden of integrating observations across viewpoints to an external world representation, while allowing the agent to decide what to examine and where to move. We introduce 3DWorld-Nav, a training-free navigation system that lets agents control virtual viewpoints and select physical destinations by pointing in rendered views. Without navigation-specific model training, the same interface achieves strong results across language-guided navigation, object-goal navigation, sequential multi-goal navigation, and embodied question answering. Ablations show that reconstructed 3D views improve navigation over camera-only observations, with further gains from agent-controlled viewpoint inspection. Our results suggest that how an agent interacts with accumulated spatial information can be as consequential as how that information is represented.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-03T12:07:52+00:00",
+      "updated": "2026-12-03T12:07:52+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.05553v1",
+      "abs_url": "https://arxiv.org/abs/2612.05553",
+      "matched_keywords": [
+        "Embodied Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:50:07.978408+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b121720910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.05398",
+      "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
+      "authors": [
+        "Yunjie Wang",
+        "Jiahui Yang",
+        "Jinglong Wang",
+        "Jiawei He",
+        "Zhiyang Zhang",
+        "Tingde Liu",
+        "Yanhao Zhang",
+        "Cong Ma",
+        "Yadong Wang",
+        "Haiguang Yang",
+        "Ronghui Zhang",
+        "Dong Liu"
+      ],
+      "abstract": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments. It combines Self-Evolving Learning during training with optional Collaborative Inference at decision time. The training process starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware online reinforcement learning to emphasize unresolved physical choices. The system is trained on a multi-source corpus containing 970,209 instruction-conditioned decision samples from HM3D, MP3D, R2R, RxR, and ScaleVLN. At inference, the Navigation Policy acts by default and can request a frozen General-Purpose VLM to verify its cached proposal or provide a bounded correction of at most three high-level pixel-goal decisions. On R2R-CE val-unseen, the panoramic Navigation Policy reaches 79.3% success, and Collaborative Inference reaches 82.5%. On RxR-CE, the corresponding success rates are 83.8% and 87.7%. A separate physical-robot evaluation reports 26 successes in 30 trials (86.7%) for the single-front-view Navigation Policy running offline onboard after simulation-only training. This robot result does not include General-Purpose VLM assistance.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published": "2026-12-03T10:08:42+00:00",
+      "updated": "2026-12-03T10:08:42+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.05398v1",
+      "abs_url": "https://arxiv.org/abs/2612.05398",
+      "matched_keywords": [
+        "VLN",
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:52:10.168178+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b1217202d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.04110",
+      "title": "SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation",
+      "authors": [
+        "Zhen Li",
+        "Zhongrui You",
+        "Junli Liu",
+        "Bin Zhao",
+        "Zhigang Wang",
+        "Xuelong Li"
+      ],
+      "abstract": "Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important for continuous flight in open 3D space without predefined route-network constraints. We introduce SpatioSight to provide spatial context aligned with intended motion, connecting task understanding and continuous flight through motion-intent-conditioned geometric prediction. The model extracts short-horizon relative motion intent from vision-language context, predicts the corresponding future 3D geometric features with a lightweight spatial world model, and combines these features with semantic context and the current state to generate fine-grained action sequences. Two-stage training separates geometric transition learning from navigation policy adaptation, allowing the policy to use predicted geometry while preserving the learned motion-to-geometry mapping. On IndoorUAV-VLA, OpenFly, and OpenFlyV2, SpatioSight achieves overall success rates of 49.53%, 46.55%, and 60.00%, exceeding the strongest compared baselines by 7.77%, 15.09%, and 21.73%, respectively.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-02T16:25:43+00:00",
+      "updated": "2026-12-02T16:25:43+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.04110v1",
+      "abs_url": "https://arxiv.org/abs/2612.04110",
+      "matched_keywords": [
+        "Aerial Vision-Language Navigation"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:54:12.408978+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b121721090>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.03878",
+      "title": "SURE: Dual-Source Uncertainty-Aware Historical Memory for Aerial Vision-Language Navigation",
+      "authors": [
+        "Heyu Sun",
+        "Hao Zhu",
+        "Wenbin Liao",
+        "Xingzhou Zhang",
+        "Wei Li",
+        "Taoying Liu"
+      ],
+      "abstract": "Aerial vision-and-language navigation (AVLN) relies on historical observations to maintain scene context over long trajectories. However, relevance to an instruction does not guarantee the reliability of an observation. Ambiguous visual correspondences and uncertain geometric evidence can accumulate in historical memory and repeatedly interfere with subsequent target predictions. This paper presents SURE, a dual-source uncertainty-aware historical memory model that addresses explicit semantic uncertainty and implicit geometric uncertainty. Specifically, we propose Semantic Alignment Uncertainty Estimation (SAUE), which quantifies semantic mismatch and correspondence ambiguity through entropy-regularized optimal transport between RGB regions and instruction features, and Geometric Consistency Uncertainty Estimation (GCUE), which assesses geometric uncertainty using instruction-conditioned depth evidence. Both modules are trained with an auxiliary cross-modal ranking objective. Their estimates are fused into a joint reliability score to reduce the contribution of unreliable observations during historical aggregation. Furthermore, we introduce Reliability-Guided Temporal Goal Update (RGTU) to moderate abrupt target changes under low reliability during inference, without introducing trainable parameters. Experiments on the CityNav benchmark demonstrate state-of-the-art navigation performance across all evaluation splits, supporting the effectiveness of uncertainty-aware historical memory.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-02T14:05:46+00:00",
+      "updated": "2026-12-02T14:05:46+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.03878v1",
+      "abs_url": "https://arxiv.org/abs/2612.03878",
+      "matched_keywords": [
+        "Aerial Vision-Language Navigation",
+        "vision-and-language navigation",
+        "CityNav"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:56:14.680301+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b12186fc50>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.03100",
+      "title": "WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation",
+      "authors": [
+        "Yunkai Yang",
+        "Leyuan Fang",
+        "Wei Fu",
+        "Yinglong Yan"
+      ],
+      "abstract": "UAV object navigation with image-specified goals guides drones toward target objects, supporting tasks such as search and rescue and infrastructure inspection. In real-world applications, UAVs often operate under adverse conditions such as rain, snow, fog, and low light, which severely affect visual perception and path planning. Existing methods mainly restore degraded observations or adapt perception and decision-making using current weather cues. However, they do not explicitly forecast how visual degradation evolves under candidate UAV actions. To address this issue, we propose WAVE-Nav, a weather-aware world model that predicts future visual conditions to guide UAV navigation. First, we introduce a Static-Dynamic Weather Representation to capture current visual degradation and its temporal changes. Second, we develop a Scene-Weather Joint World Model to predict future scene and weather features under candidate actions. Third, we design Weather-Aware Action Evaluation to select actions based on predicted weather changes, goal progress, and geometric constraints. We also introduce AW-UON, a dataset with over 25,000 trajectories across 19 environments under single and mixed adverse conditions. Experiments show improved navigation success and fewer collisions compared with evaluated baselines, while real-world UAV tests further demonstrate its practical potential. Our code and dataset will be publicly available.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-02T03:57:33+00:00",
+      "updated": "2026-12-02T03:57:33+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.03100v1",
+      "abs_url": "https://arxiv.org/abs/2612.03100",
+      "matched_keywords": [
+        "UAV Object Navigation",
+        "UAV navigation"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T07:58:16.894546+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b12186c190>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.03001",
+      "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+      "authors": [
+        "Peng Xu",
+        "Chengcheng Wang",
+        "Linbo Wang",
+        "Xiaoheng Deng",
+        "Shaohua Wan"
+      ],
+      "abstract": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating semantic gaps between multimodal perception and action. To address these limitations, we propose AeroVLA, a minimalist end-to-end vision-language-action framework. First, we introduce a dual-view perception strategy that reduces visual redundancy while preserving cues for forward navigation and precise grounding. Second, to improve navigation autonomy, we replace step-by-step oracle guidance with fuzzy hints that convey the approximate relative direction of the target. Finally, we unify continuous 3-degree-of-freedom kinematic commands and an intrinsic landing signal in a single control space, allowing the policy to decide when to stop without an external object detector. On TravelUAV, AeroVLA performs well in seen environments and shows strong generalization to unseen maps. We further examine the empirical basis of directional hint design, compare hint granularities and representations in closed loop, and probe policy attention and responses to textual edits. A Q8-quantized policy deployed on a Jetson Orin NX achieves an inference rate of 1.17 Hz, with real-world trials providing preliminary evidence of sim-to-real transfer without real-world fine-tuning.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-12-02T02:17:11+00:00",
+      "updated": "2026-12-02T02:17:11+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.03001v1",
+      "abs_url": "https://arxiv.org/abs/2612.03001",
+      "matched_keywords": [
+        "UAV Navigation",
+        "Vision-language navigation"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-05T08:00:19.130038+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x70b12186ead0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.02981",
+      "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+      "authors": [
+        "Aathman Tharmasanthiran",
+        "Robin M. A. Eshraghi",
+        "Jayanth Srinivasa",
+        "Akshay Jajoo",
+        "Upinder Kaur"
+      ],
+      "abstract": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation models to track task state in text transcripts, judge visual groundings, and dispatch irreversible physical motions. We contend that dependable zero-shot robot autonomy depends on moving these executive responsibilities into a dedicated runtime harness. We present ANCHOR, a verify-before-commit executive harness in which stateless, interchangeable vision-language model (VLM) planners act exclusively through typed semantic primitives. Geometric adapters lift 2D images and map points into 3D metric goals for off-the-shelf mapping, navigation, segmentation, and grasping modules. To resolve the standoff mismatch between obstacle-inflated base navigation and close-range perception, a visibility-constrained whole-body inverse kinematics solver couples base placement with 6-DoF manipulation. Programmatic transition rules update task checklists and uncertainty-aware spatial memory directly from execution outcomes, while multi-stage visual gates screen flawed groundings before motion and audit trajectories afterward. Operating zero-shot without demonstrations, ANCHOR improves R2R-CE navigation success from 48.0% to 63.0% over a matched-backbone tool-calling agent and raises mean partial-completion q-scores from 26.6% to 67.3% across five embodiment-adapted OmniGibson household tasks over the demonstration-trained 2025 BEHAVIOR Challenge winner.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-02T01:43:36+00:00",
+      "updated": "2026-12-02T01:43:36+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.02981v1",
+      "abs_url": "https://arxiv.org/abs/2612.02981",
+      "matched_keywords": [
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:35:33.182568+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0f9ae90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01567",
+      "title": "ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation",
+      "authors": [
+        "Haoyu Wang",
+        "Haitao He",
+        "Qinggang Meng"
+      ],
+      "abstract": "Vision-and-Language Navigation (VLN) policies built on large vision-language models can still fail by taking a wrong turn or stopping in the wrong place. Correcting such errors typically requires retraining the policy. We introduce ArbiterVLN, which improves a frozen VLN policy at test time through bounded arbitration. At each decision step, the action chunk generated by the policy itself competes against a small library of alternative action chunks, and two trained critics evaluate these candidates. The Move Critic is a small language model that receives the same instruction and observations as the policy, along with the policy's hidden states. It estimates how many actions would remain to the goal after each candidate movement. The Stop Critic predicts the probability that stopping at the current position would succeed. ArbiterVLN uses the policy's likelihoods as a prior, and the critics may raise or lower the likelihood of each candidate only within a bounded range. A choice whose prior clearly leads the others is never overturned. Both critics are trained on the policy's own trajectories from only 7,705 episodes, a quarter of the R2R-CE and RxR-CE training datasets. For each policy, we measure the gap between its two highest candidate scores on these trajectories. We use the same percentile of these gaps across policies to set each policy's adjustment bound without additional labels. On the val-unseen splits of R2R-CE and RxR-CE, ArbiterVLN improves the success rates of three frozen policies by 1.9-4.4 percentage points. Code is available at https://github.com/HYW1083/ArbiterVLN.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published": "2026-12-01T11:22:29+00:00",
+      "updated": "2026-12-01T11:22:29+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01567v1",
+      "abs_url": "https://arxiv.org/abs/2612.01567",
+      "matched_keywords": [
+        "Vision-and-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:37:35.481853+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0e50910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01439",
+      "title": "BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation",
+      "authors": [
+        "Hanyu Liu",
+        "Guoxuan Chi",
+        "Yuchong Gao",
+        "Danyang Li",
+        "Zheng Yang"
+      ],
+      "abstract": "Audio--visual navigation in multi-source environments requires an embodied agent to determine whether auditory and visual observations refer to the target, reject salient distractors, and retrieve useful history during long-horizon search. Existing methods often fuse modality-specific observations and memory features without explicitly modeling target-conditioned cross-modal congruency or selective information regulation, leading to false confirmation and redundant exploration. We propose BioAVNav, a bio-inspired hierarchical framework with two components. A congruency gate inspired by the superior temporal sulcus (STS) scores audio--visual event pairs using target identity, spatial agreement, and task-schema relevance, enhancing target-consistent evidence while suppressing incongruent pairs. A controller inspired by the prefrontal cortex (PFC) uses the task goal and inferred scene schema to filter current multi-sensory evidence and query multi-scale spatial memory for decision-relevant history. Experiments in multi-source environments show that BioAVNav improves navigation success, action efficiency, path efficiency, and target localization over representative baselines. Ablation studies confirm that both components contribute to these improvements, while further analyses show that the model forms scene-consistent task schemas and assigns higher readout weights to decision-relevant memories. Overall, BioAVNav provides a structured approach to target-conditioned multi-sensory regulation for embodied navigation under partial observability.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-01T09:58:01+00:00",
+      "updated": "2026-12-01T09:58:01+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01439v1",
+      "abs_url": "https://arxiv.org/abs/2612.01439",
+      "matched_keywords": [
+        "embodied navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:39:37.774029+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0e502d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01281",
+      "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "authors": [
+        "Yiei Wang",
+        "Delun Li",
+        "Rui Chen",
+        "Xueyao Wei",
+        "Xiheng Yu",
+        "Qi Wang",
+        "Xingyu Chen",
+        "Junzhi Yu"
+      ],
+      "abstract": "Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments. However, existing navigation approaches generally assume static environments or support only limited forms of interaction, restricting their applicability to complex long-horizon tasks. This paper presents HarnessNav-0, a generalizable interactive navigation agent based on a hierarchical Agent-Skill-Robot architecture. The agent layer interprets instructions and observations, maintains a semantic topological graph, and performs progress-aware task decomposition and online replanning. The skill layer dynamically composes reusable skills, while the robot layer translates high-level skill invocations into platform-specific controls. We present extensive results, including comparisons, ablation studies, and real-world experiments. The obtained results establish HarnessNav-0 as an effective framework for long-horizon interactive navigation across diverse scenes and tasks, while achieving success rates of 34.1% and 22.73% on navigation-only and interactive navigation tasks in the interactive navigation benchmark, outperforming the compared models by 13.1% and 12.57%, respectively.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-01T08:44:41+00:00",
+      "updated": "2026-12-01T08:44:41+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01281v1",
+      "abs_url": "https://arxiv.org/abs/2612.01281",
+      "matched_keywords": [
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:41:40.094512+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0e51090>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01211",
+      "title": "FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation",
+      "authors": [
+        "Masanari Oi",
+        "Taiki Miyanishi",
+        "Nakamasa Inoue",
+        "Daisuke Oba",
+        "Naoaki Okazaki"
+      ],
+      "abstract": "In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to further navigation errors. We propose FaB-Fly, a zero-shot hierarchical navigation framework that uses Foresight to select targets and Backtracking to recover from incorrect target choices. Foresight uses a video world model to generate a flight video for each candidate, based on the current observation and a candidate-specific movement instruction. A multimodal large language model compares the predicted videos against the corresponding part of the navigation instruction to select the target. After execution, Backtracking evaluates the observed flight against the same part of the instruction. If the observed flight does not match that part, the UAV returns to the previous decision point and retries with another candidate. Experiments on AerialVLN-S and AerialVLN-Fine show that FaB-Fly outperforms baseline methods in success rate. Further analyses confirm the effectiveness of both Foresight and Backtracking, and show a favorable trade-off between performance and computation time.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-01T07:51:22+00:00",
+      "updated": "2026-12-01T07:51:22+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01211v1",
+      "abs_url": "https://arxiv.org/abs/2612.01211",
+      "matched_keywords": [
+        "Vision-and-Language Navigation",
+        "UAV) follows natural-language instruction",
+        "navigation instruction",
+        "AerialVLN"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:43:42.358510+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0f9bc50>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01187",
+      "title": "CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation",
+      "authors": [
+        "Han Zhou",
+        "Ruiqi Zeng",
+        "Lucy Jiao",
+        "Zhejia Wen",
+        "Jianya Guo",
+        "Tengteng Pan",
+        "Xiao Song"
+      ],
+      "abstract": "Vision-language navigation (VLN) requires agents to integrate spatial information across time under partial observability. However, accumulated environmental information poses a challenge to the bounded context of vision-language models (VLMs), making it difficult to balance global spatial coverage and fine-grained local geometry. We propose CoReMem, a coverage-aware multi-resolution spatial memory framework that enables effective utilization of long-term spatial information under a fixed representation budget through structured bird's-eye-view (BEV) representations and adaptive spatial organization. CoReMem incrementally fuses cross-view RGB-depth (RGB-D) observations in a unified world coordinate system to construct persistent multi-resolution BEV memory. We introduce a coverage-guided coarse-to-fine spatial allocation mechanism that preserves the structure of explored environments while adaptively refining local geometry within a fixed node budget. In addition, an object-centric semantic memory with ownership-consistent region organization, together with a type-aware spatial interaction encoder, integrates multi-scale geometric structures and cross-view semantic relationships into compact spatial representations that condition a frozen vision-language navigation policy. Experiments on Room-to-Room Continuous Environments (R2R-CE) and Room-Across-Room (RxR-CE) unseen validation splits achieve success rate/path-length-weighted success (SR/SPL) of 63.8%/57.6% and 61.8%/53.5%, respectively.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-01T07:36:44+00:00",
+      "updated": "2026-12-01T07:36:44+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01187v1",
+      "abs_url": "https://arxiv.org/abs/2612.01187",
+      "matched_keywords": [
+        "Vision-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-02T21:45:44.613910+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7c1de0f98190>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.01147",
+      "title": "ReGeoVLN: Reliability-Guided Geometric State Learning for Vision-Language Navigation",
+      "authors": [
+        "Ruiqi Zeng",
+        "Han Zhou",
+        "Lucy Jiao",
+        "Zhejia Wen",
+        "Jianya Guo",
+        "Tengteng Pan",
+        "Xiao Song"
+      ],
+      "abstract": "Existing Vision-Language Navigation (VLN) methods often lack explicit modeling of action-induced geometric state changes. However, learning such transitions from RGB observations is challenging, as estimated geometric states can be unreliable due to occlusions, dynamic objects, and reconstruction errors. To this end, we propose ReGeoVLN, a reliability-guided geometric state learning framework for VLN. ReGeoVLN uses Adaptive Feature Fusion to combine multi-view geometric features from VGGT with semantic features from Qwen2.5-VL, producing geometry-aware representations for navigation. Action-Conditioned Geometric State Learning then predicts subsequent geometric states conditioned on navigation actions, providing explicit supervision for action-dependent spatial changes. Since the geometric targets used for this prediction may contain errors, Reliability-Guided Transition Supervision estimates cross-frame geometric consistency via depth reprojection using predicted depth and camera motion, and adaptively weights the transition loss accordingly. The transition targets and reliability estimation are used only during training, while inference requires only RGB observations and language instructions. Experiments show that ReGeoVLN achieves substantial improvements in navigation performance on the R2R-CE and RxR-CE benchmarks, demonstrating the effectiveness of our design.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-01T07:09:43+00:00",
+      "updated": "2026-12-01T07:09:43+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.01147v1",
+      "abs_url": "https://arxiv.org/abs/2612.01147",
+      "matched_keywords": [
+        "Vision-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-01T16:06:27.391995+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7b3e26a72e90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2611.41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Weicheng Feng",
+        "Shaojie Ren",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Liang Xu",
+        "Tonghua Su",
+        "Chen Gao",
+        "Yong Li",
+        "Zhibo Chen"
+      ],
+      "abstract": "Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given causal egocentric observations and a language instruction, its front end synthesizes, visually refines, and verifies a metric scene program against observed views before planning a collision-free path toward the instructed target. This front end drives two interchangeable back ends: frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277 to 0.503 in weighted overall (WO) score, leading all zero-shot baselines and surpassing the fine-tuned reference (0.478 WO). The same scene code and proxies transfer zero-shot to SolarRenderer (0.496 WO) and EdenLive (0.494 WO). Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor 3DGS scans, executable spatial memory outperforms episodic memory in long-horizon arrival and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-11-30T17:44:56+00:00",
+      "updated": "2026-12-03T14:52:08+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.41729v3",
+      "abs_url": "https://arxiv.org/abs/2611.41729",
+      "matched_keywords": [
+        "Embodied navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-01T16:08:29.550790+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7b3e26924910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2611.41535",
+      "title": "ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation",
+      "authors": [
+        "Bin Wang",
+        "Zihao Xin",
+        "Tuo Chen",
+        "Weihao Luo",
+        "Lianyu Hu",
+        "Runmin Cong",
+        "Wentong Li",
+        "Wei Zhang",
+        "Xudong Jiang"
+      ],
+      "abstract": "Tool-calling vision-language models (VLMs) enable agentic navigation by acquiring spatial evidence and retrieving visual memories before acting. However, invoking a powerful API VLM model throughout this process makes each movement depend on multiple costly inference rounds. We introduce ScoutNav, an agentic framework for cost-efficient vision-and-language navigation in continuous environments based on look-act decoupling. The key idea is to allocate model capacity according to an operation's effect on the trajectory: gather evidence locally and retain the stronger model for action selection. A local Scout queries depth and recalls past observations until it proposes moving or stopping, at which point control passes to a core VLM Decider without executing the proposal. The Decider receives current observations and a compact evidence packet augmented with a geometric scene sketch, and can request further evidence before choosing an action. When a waypoint fails the geometric feasibility check, bounded local repair searches for an executable target within the Decider's intended direction. This division of work requires neither navigation specific training nor a learned routing model. On the Rand100 protocol for R2R-CE val-unseen, ScoutNav achieves a success rate of up to 86.0% while reducing costs by nearly half.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-11-30T16:18:19+00:00",
+      "updated": "2026-11-30T16:18:19+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.41535v1",
+      "abs_url": "https://arxiv.org/abs/2611.41535",
+      "matched_keywords": [
+        "Vision-and-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-01T16:10:31.692807+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7b3e269242d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2611.39655",
+      "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "authors": [
+        "Xinze Du",
+        "Haokai Zhang",
+        "Chi Zhang",
+        "Yunze Zhang",
+        "Zichong Shi",
+        "Linhao Zhong",
+        "Kaijun Wang",
+        "Changtao Miao",
+        "Chenchen Jing",
+        "Yuhang Ding",
+        "Liyang Li",
+        "Muzhi Zhu",
+        "Zhiyue Zhao",
+        "Zongze Du",
+        "Hao Zhong",
+        "Yuling Xi",
+        "Hao Chen",
+        "Chunhua Shen"
+      ],
+      "abstract": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model actively manages the memory bank and selects navigation targets by pointing in overhead view or BEV. Moreover, pluggable task interfaces then translate model actions into task-specific operations, adapting EmbodiedBrain to multiple embodied tasks. Experiments across vision-and-language navigation, object-goal navigation, lifelong tasks, embodied question answering and interaction tasks show competitive results without task-specific policy fine-tuning. Deployment on a Unitree G1 further validates EmbodiedBrain's effectiveness on a real-world long-horizon task requiring planning and memory. Further analyses offer insights into the design principles underlying its effectiveness. Code will be released.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-11-29T13:18:27+00:00",
+      "updated": "2026-11-29T13:18:27+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.39655v1",
+      "abs_url": "https://arxiv.org/abs/2611.39655",
+      "matched_keywords": [
+        "vision-and-language navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-06"
+    }
+  ],
+  "summarized_count": 0,
+  "skipped_no_summary": 0
+}
