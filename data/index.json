@@ -2042,7 +2042,25 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-05.json"
+    },
+    "2612.07064": {
+      "arxiv_id": "2612.07064",
+      "title": "Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation",
+      "date": "2026-12-07",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-07.json"
+    },
+    "2612.06975": {
+      "arxiv_id": "2612.06975",
+      "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
+      "date": "2026-12-07",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-07.json"
     }
   },
-  "last_updated": "2026-12-06T07:32:44.289323+00:00"
+  "last_updated": "2026-12-07T08:15:24.252162+00:00"
 }
