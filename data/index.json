@@ -2060,7 +2060,106 @@
       "is_uav_vln": false,
       "primary_category": "cs.CV",
       "path": "papers/papers-2026-12-07.json"
+    },
+    "2612.11683": {
+      "arxiv_id": "2612.11683",
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.11564": {
+      "arxiv_id": "2612.11564",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.10961": {
+      "arxiv_id": "2612.10961",
+      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.LG",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.10789": {
+      "arxiv_id": "2612.10789",
+      "title": "Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.10313": {
+      "arxiv_id": "2612.10313",
+      "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.09913": {
+      "arxiv_id": "2612.09913",
+      "title": "HumanWay: Human-Centric Social Reasoning and Trajectory-Guided Planning for Zero-Shot Vision-and-Language Navigation in Dynamic Multi-Human Environments",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.09755": {
+      "arxiv_id": "2612.09755",
+      "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.09613": {
+      "arxiv_id": "2612.09613",
+      "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.09062": {
+      "arxiv_id": "2612.09062",
+      "title": "High-Order Control Barrier Function Adaptation in SE(3)",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.08977": {
+      "arxiv_id": "2612.08977",
+      "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.08956": {
+      "arxiv_id": "2612.08956",
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "date": "2026-12-08",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-08.json"
     }
   },
-  "last_updated": "2026-12-07T08:15:24.252162+00:00"
+  "last_updated": "2026-12-08T11:18:27.552946+00:00"
 }
