@@ -2159,7 +2159,43 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-08.json"
+    },
+    "2612.13264": {
+      "arxiv_id": "2612.13264",
+      "title": "Height-Aware World Modeling for Continuous Vision-and-Language Navigation",
+      "date": "2026-12-09",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-09.json"
+    },
+    "2612.13021": {
+      "arxiv_id": "2612.13021",
+      "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+      "date": "2026-12-09",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-09.json"
+    },
+    "2612.12981": {
+      "arxiv_id": "2612.12981",
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "date": "2026-12-09",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-09.json"
+    },
+    "2612.12106": {
+      "arxiv_id": "2612.12106",
+      "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+      "date": "2026-12-09",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-09.json"
     }
   },
-  "last_updated": "2026-12-08T11:18:27.552946+00:00"
+  "last_updated": "2026-12-09T11:30:13.575515+00:00"
 }
