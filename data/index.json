@@ -2195,7 +2195,25 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-09.json"
+    },
+    "2612.14752": {
+      "arxiv_id": "2612.14752",
+      "title": "Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests",
+      "date": "2026-12-10",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.LG",
+      "path": "papers/papers-2026-12-10.json"
+    },
+    "2612.14496": {
+      "arxiv_id": "2612.14496",
+      "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+      "date": "2026-12-10",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-10.json"
     }
   },
-  "last_updated": "2026-12-09T11:30:13.575515+00:00"
+  "last_updated": "2026-12-10T14:32:10.508661+00:00"
 }
