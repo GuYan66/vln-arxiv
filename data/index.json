@@ -2213,7 +2213,34 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-10.json"
+    },
+    "2612.17206": {
+      "arxiv_id": "2612.17206",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "date": "2026-12-11",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-11.json"
+    },
+    "2612.16723": {
+      "arxiv_id": "2612.16723",
+      "title": "SOPAN: Turning Scene Understanding into Aerial Object Navigation",
+      "date": "2026-12-11",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-11.json"
+    },
+    "2612.16456": {
+      "arxiv_id": "2612.16456",
+      "title": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
+      "date": "2026-12-11",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-11.json"
     }
   },
-  "last_updated": "2026-12-10T14:32:10.508661+00:00"
+  "last_updated": "2026-12-11T15:12:32.327767+00:00"
 }
