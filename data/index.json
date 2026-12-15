@@ -2240,7 +2240,115 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-11.json"
+    },
+    "2612.22486": {
+      "arxiv_id": "2612.22486",
+      "title": "PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.22428": {
+      "arxiv_id": "2612.22428",
+      "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.22279": {
+      "arxiv_id": "2612.22279",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.AI",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.20732": {
+      "arxiv_id": "2612.20732",
+      "title": "Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.20084": {
+      "arxiv_id": "2612.20084",
+      "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.20068": {
+      "arxiv_id": "2612.20068",
+      "title": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.18284": {
+      "arxiv_id": "2612.18284",
+      "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.18229": {
+      "arxiv_id": "2612.18229",
+      "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.18219": {
+      "arxiv_id": "2612.18219",
+      "title": "ST2Nav: Learning Spatio-Temporal Relations for Topological Vision-and-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.18017": {
+      "arxiv_id": "2612.18017",
+      "title": "HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.17877": {
+      "arxiv_id": "2612.17877",
+      "title": "ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-15.json"
+    },
+    "2612.17522": {
+      "arxiv_id": "2612.17522",
+      "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+      "date": "2026-12-15",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-15.json"
     }
   },
-  "last_updated": "2026-12-13T13:27:52.640516+00:00"
+  "last_updated": "2026-12-15T19:57:07.800063+00:00"
 }
