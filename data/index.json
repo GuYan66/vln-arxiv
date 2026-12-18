@@ -2357,7 +2357,34 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-17.json"
+    },
+    "2612.28974": {
+      "arxiv_id": "2612.28974",
+      "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+      "date": "2026-12-18",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-18.json"
+    },
+    "2612.28726": {
+      "arxiv_id": "2612.28726",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "date": "2026-12-18",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-18.json"
+    },
+    "2612.27944": {
+      "arxiv_id": "2612.27944",
+      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+      "date": "2026-12-18",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.AI",
+      "path": "papers/papers-2026-12-18.json"
     }
   },
-  "last_updated": "2026-12-17T05:54:28.324062+00:00"
+  "last_updated": "2026-12-18T05:29:12.612854+00:00"
 }
