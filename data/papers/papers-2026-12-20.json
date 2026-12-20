@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-20",
+  "categories": [
+    "cs.CV",
+    "cs.RO",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "query": "(cat:cs.CV OR cat:cs.RO OR cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.MA) AND (abs:\"vision-language navigation\" OR ti:\"vision-language navigation\" OR abs:\"vision and language navigation\" OR ti:\"vision and language navigation\" OR abs:\"vision-and-language navigation\" OR ti:\"vision-and-language navigation\" OR abs:VLN OR ti:VLN OR abs:\"aerial vision-language\" OR ti:\"aerial vision-language\" OR abs:\"aerial navigation\" OR ti:\"aerial navigation\" OR abs:\"drone navigation\" OR ti:\"drone navigation\" OR abs:\"UAV navigation\" OR ti:\"UAV navigation\" OR abs:\"UAV vision-language\" OR ti:\"UAV vision-language\" OR abs:\"embodied navigation\" OR ti:\"embodied navigation\" OR abs:\"language grounded navigation\" OR ti:\"language grounded navigation\" OR abs:\"instruction following navigation\" OR ti:\"instruction following navigation\" OR abs:\"navigation instruction\" OR ti:\"navigation instruction\" OR abs:AerialVLN OR ti:AerialVLN OR abs:CityNav OR ti:CityNav)",
+  "papers": [
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-18T05:25:08.112840+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7efe2bb92e90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.28974",
+      "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+      "authors": [
+        "Tengteng Zhu",
+        "Can Liu",
+        "Feng Liang",
+        "Wen Xiaolin",
+        "Kai Yin",
+        "Hao Wang",
+        "Yong Wang"
+      ],
+      "abstract": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-17T15:49:36+00:00",
+      "updated": "2026-12-17T15:49:36+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.28974v1",
+      "abs_url": "https://arxiv.org/abs/2612.28974",
+      "matched_keywords": [
+        "Vision-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-18T05:27:10.331228+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7efe2ba48910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.28726",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "authors": [
+        "Mengyang Li",
+        "Shengmin Song",
+        "Youquan Liu",
+        "Wenhui Wei",
+        "Alan Liang",
+        "Yu Yang",
+        "Runnan Chen",
+        "Yuexin Ma"
+      ],
+      "abstract": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-12-17T14:05:36+00:00",
+      "updated": "2026-12-17T14:05:36+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.28726v1",
+      "abs_url": "https://arxiv.org/abs/2612.28726",
+      "matched_keywords": [
+        "vision-and-language navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-18T05:29:12.607677+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7efe2ba482d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.27944",
+      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+      "authors": [
+        "Zeyuan Yang",
+        "Jacob Krantz",
+        "Zhiheng Li",
+        "Zhenghao Peng",
+        "Shibo Zhao",
+        "Chuang Gan",
+        "Chen Feng",
+        "Yunsheng Tian"
+      ],
+      "abstract": "Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a place shown in a photo. However, prior agentic harnesses often rely on fixed workflows or task-specific modules. We present ATHENA, a minimal task-agnostic harness that equips VLMs with only two types of tools, perception and movement, without task-specific design. The agent decides when to perceive, when to move with tools, and when to act directly with primitive actions. Without extra training, ATHENA outperforms prior agentic harnesses with real movement on six benchmarks across four task families with VLMs of varying capability, reaching 86.0% SR on R2R-CE with GPT-6-Astra. We further deploy ATHENA on a Unitree G1 for real-world multi-room exploration. Our analysis reveals that evaluation configurations alone can shift success rates by 12 points, that perception rather than movement is the main bottleneck for object search, and that additional components such as stop verification or backtracking do not yield consistent gains, supporting a minimal design.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-17T05:24:45+00:00",
+      "updated": "2026-12-17T05:24:45+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.27944v1",
+      "abs_url": "https://arxiv.org/abs/2612.27944",
+      "matched_keywords": [
+        "Embodied Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-17T05:54:28.319327+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x723501f9ae90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.25795",
+      "title": "RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents",
+      "authors": [
+        "Ziyang Sun",
+        "Rundong Jia",
+        "Yuhang Wang",
+        "Yaxuan Wang",
+        "Bowen Ye",
+        "Yifan Xiang",
+        "Yitong Peng",
+        "Yuanjing Lin",
+        "Wenming Zhou",
+        "Tong Yang"
+      ],
+      "abstract": "Embodied agents operating under partial observability must decide when to act, acquire information, or stop. Past experience can inform these decisions only when its applicability is established and its evidence is connected to execution constraints. We present RAMP, a risk-aware memory-guided planning framework for embodied navigation. RAMP organizes source records, risk memory cards, and cross-case rules into a traceable hierarchy that preserves applicability conditions, action outcomes, and mitigation measures. Under a fixed context budget, role-conditioned retrieval supplies complementary evidence to an Advocate, a Critic, and a Decision agent. Scene- and memory-based risk assessments and deliberation-informed uncertainty constrain deterministic skill selection, followed by an independent pre-execution check. On a 160-scenario simulated authorization benchmark, RAMP reduces violation episodes from 13 to zero and increases zero-violation completion from 70.6% to 80.0% relative to a single-agent planner. In a 12-building curriculum with supplied failure records, RAMP avoids the hidden hazard in 78% of the 36 building-attempt pairs, against 42% for a planner given raw history and 8% for a single planner with no history. Across deployment snapshots, RAMP records fewer violation episodes than the single-agent planner, while completion gains remain snapshot-dependent.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-16T03:00:19+00:00",
+      "updated": "2026-12-16T03:00:19+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.25795v1",
+      "abs_url": "https://arxiv.org/abs/2612.25795",
+      "matched_keywords": [
+        "embodied navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-15T19:34:42.879147+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7d0bb039ae90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.22486",
+      "title": "PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation",
+      "authors": [
+        "Zejun Wei",
+        "Jiehao Luo",
+        "Jintao Cheng",
+        "Shiyang Chen",
+        "Weiqi Wang",
+        "Bohan Guo",
+        "Jianyuan Ni",
+        "Xiaoyu Tang"
+      ],
+      "abstract": "Vision-language navigation in dynamic social environments requires robots to adapt local execution to human interactions while preserving the original navigation intent. Existing advances in multimodal understanding and human-aware navigation improve responses to humans, yet the connection between local adaptation and continued task execution remains underexplored. We present PIVOT, an intent-preserving framework organized around Preserve, Foresee, Intervene, and Reconnect. PIVOT anticipates outcomes across alternative executions toward the same goal to guide local intervention. Goal-preserving reconnection then aligns the resulting state with the ongoing task, enabling continued navigation after local adaptation. Extensive experiments on HA-VLNCE demonstrate PIVOT's state-of-the-art performance in improving navigation success and reducing collisions.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-14T15:27:20+00:00",
+      "updated": "2026-12-14T15:27:20+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.22486v1",
+      "abs_url": "https://arxiv.org/abs/2612.22486",
+      "matched_keywords": [
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-15T19:36:45.303117+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7d0bb0250910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.22428",
+      "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+      "authors": [
+        "Liang Su",
+        "Zining Wang",
+        "Xinhua Lai",
+        "Jungang Xu"
+      ],
+      "abstract": "Most continuous vision-and-language navigation (VLN-CE) methods cast control as autoregressive text generation, decoding a single action sequence token by token. This single-path paradigm not only incurs sequential decoding latency, but also discards directional consensus and backup continuations across closely related candidate trajectories. However, distinct candidate action sequences often share the same initial moves before diverging in later steps; retaining only one sequence ignores the support of other candidates for the current move and limits the agent's ability to adapt when locally obstructed. Motivated by this observation, we propose DiscVLN, a discriminative multi-trajectory joint decision-making framework built on a multimodal decision model. Instantiated on the 2.21B-parameter d3-nano backbone, DiscVLN takes a single-turn instruction, a fixed budget of uniformly sampled historical RGB views, and the current observation, and reuses the native option readout to score all 121 valid action chunks in a single forward pass, summing shared-prefix probabilities to unify training supervision and execution-time switching. After supervised imitation (SFT) and online DAgger fine-tuning on R2R-CE and RxR-CE, we further introduce Cache-Portfolio Policy Optimization (CPPO), an online reinforcement learning algorithm that optimizes ordered trajectory portfolios in closed loop. On the R2R-CE and English RxR-CE unseen validation splits, DiscVLN achieves 55.8% and 52.6% success rate, respectively. Holding model weights fixed, expanding cache capacity from 1 to 4 improves success rate by +1.0 and +0.5 percentage points on the two benchmarks, confirming the direct benefit of multi-trajectory joint decision-making over single-path execution.",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-14T15:07:23+00:00",
+      "updated": "2026-12-14T15:07:23+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.22428v1",
+      "abs_url": "https://arxiv.org/abs/2612.22428",
+      "matched_keywords": [
+        "Vision-and-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-15T19:38:47.618464+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7d0bb02502d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.22279",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "authors": [
+        "Lin Zhao",
+        "Xiangxian Li",
+        "Yang Gu",
+        "Anran Lu",
+        "Yawen Zheng",
+        "Haiyan Li",
+        "Juan Liu",
+        "Yulong Bian",
+        "Di Huang"
+      ],
+      "abstract": "Vision-Language Navigation (VLN) is progressing toward instruction-driven UAV agents for autonomous inspection. Prevailing benchmarks focus on destination arrival, neglecting whether agents acquire task-valid visual evidence after arrival. We formalize this discrepancy as the reachability-completion gap, wherein navigation success does not entail embodied completion. To study this gap, we introduce AirInspect, a benchmark built on the Landmark-Target-Evidence (L-T-E) protocol that separately evaluates semantic navigation, viewpoint refinement, and evidence acquisition. We further present ActUAV, a hierarchical active-perception method that decouples long-range semantic navigation from near-field optimization via event-triggered recovery and deterministic geometric gating. Experiments in simulation show that ActUAV outperforms tested baselines, while AirInspect exposes post-arrival evidence failures (especially in fine-grained inspection) obscured by navigation-centric metrics. These findings underscore the necessity of evaluating embodied visual completion beyond mere arrival.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-14T13:51:30+00:00",
+      "updated": "2026-12-14T13:51:30+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.22279v1",
+      "abs_url": "https://arxiv.org/abs/2612.22279",
+      "matched_keywords": [
+        "UAV Vision-Language Navigation",
+        "Vision-Language Navigation",
+        "VLN"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-20"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-15T19:40:49.895103+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7d0bb0251090>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.20732",
+      "title": "Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model",
+      "authors": [
+        "Jiahang Liu",
+        "Tianyu Xu",
+        "Wenbo Cui",
+        "Renshuo Chi",
+        "Zhiyong Wang",
+        "Lu Yue",
+        "Minghan Li",
+        "Jiawei Chen",
+        "Ruochen Xu",
+        "Zhizheng Zhang",
+        "He Wang"
+      ],
+      "abstract": "General-purpose household robots are expected to follow language instructions across rooms, integrating long-horizon navigation with precise object interaction. However, the separation of navigation and manipulation introduces brittle execution handoffs, hindering reliable mobile manipulation and scalable learning from heterogeneous embodied data. We introduce Nav2Manip, to our knowledge the first unified model for Vision-Language Navigation and Manipulation (VLNM) that continuously follows route-level language instructions from long-horizon navigation across rooms through physical grasping, with zero-shot sim-to-real transfer. To reconcile the conflicting memory demands of navigation and manipulation, we introduce Asymmetric Temporal Memory, which channels historical context through current representations to guide action generation. Correlation-Aware Noise Forcing facilitates coordinated whole-body action generation by learning an observation-conditioned, full-covariance Gaussian source for flow matching. We establish Nav2Manip-Bench, a benchmark requiring robots to navigate to designated locations and physically grasp target objects under natural-language guidance. Trained on only simulated data, Nav2Manip improves Success Rate by 18.8 percentage points over the baseline on Nav2Manip-Bench and successfully transfers to physical robots without real-world fine-tuning. We will release the benchmark, the data and the model.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-13T13:10:38+00:00",
+      "updated": "2026-12-13T13:10:38+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.20732v1",
+      "abs_url": "https://arxiv.org/abs/2612.20732",
+      "matched_keywords": [
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-20"
+    }
+  ],
+  "summarized_count": 0,
+  "skipped_no_summary": 0
+}
