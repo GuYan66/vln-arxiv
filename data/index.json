@@ -2384,7 +2384,52 @@
       "is_uav_vln": false,
       "primary_category": "cs.AI",
       "path": "papers/papers-2026-12-18.json"
+    },
+    "2612.30655": {
+      "arxiv_id": "2612.30655",
+      "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+      "date": "2026-12-21",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-21.json"
+    },
+    "2612.30565": {
+      "arxiv_id": "2612.30565",
+      "title": "NaviWAM: Coupled World-Action Prediction for Embodied Navigation",
+      "date": "2026-12-21",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-21.json"
+    },
+    "2612.30218": {
+      "arxiv_id": "2612.30218",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "date": "2026-12-21",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-21.json"
+    },
+    "2612.30215": {
+      "arxiv_id": "2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "date": "2026-12-21",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-21.json"
+    },
+    "2612.29957": {
+      "arxiv_id": "2612.29957",
+      "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+      "date": "2026-12-21",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.AI",
+      "path": "papers/papers-2026-12-21.json"
     }
   },
-  "last_updated": "2026-12-20T05:00:29.752283+00:00"
+  "last_updated": "2026-12-21T05:50:59.856160+00:00"
 }
