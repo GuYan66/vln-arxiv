@@ -2429,7 +2429,34 @@
       "is_uav_vln": false,
       "primary_category": "cs.AI",
       "path": "papers/papers-2026-12-21.json"
+    },
+    "2612.34244": {
+      "arxiv_id": "2612.34244",
+      "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+      "date": "2026-12-22",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-22.json"
+    },
+    "2612.33969": {
+      "arxiv_id": "2612.33969",
+      "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+      "date": "2026-12-22",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-22.json"
+    },
+    "2612.32189": {
+      "arxiv_id": "2612.32189",
+      "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation",
+      "date": "2026-12-22",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-22.json"
     }
   },
-  "last_updated": "2026-12-21T05:50:59.856160+00:00"
+  "last_updated": "2026-12-22T06:49:54.917526+00:00"
 }
