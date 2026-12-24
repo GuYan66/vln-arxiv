@@ -2456,7 +2456,115 @@
       "is_uav_vln": false,
       "primary_category": "cs.CV",
       "path": "papers/papers-2026-12-22.json"
+    },
+    "2612.38342": {
+      "arxiv_id": "2612.38342",
+      "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.38133": {
+      "arxiv_id": "2612.38133",
+      "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.38127": {
+      "arxiv_id": "2612.38127",
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.37792": {
+      "arxiv_id": "2612.37792",
+      "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.37685": {
+      "arxiv_id": "2612.37685",
+      "title": "Frontier Models are Strong Closed-Loop Drivers",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.37020": {
+      "arxiv_id": "2612.37020",
+      "title": "Situating Memory for Embodied Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.36254": {
+      "arxiv_id": "2612.36254",
+      "title": "Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.36200": {
+      "arxiv_id": "2612.36200",
+      "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.35640": {
+      "arxiv_id": "2612.35640",
+      "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.34907": {
+      "arxiv_id": "2612.34907",
+      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.34840": {
+      "arxiv_id": "2612.34840",
+      "title": "OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.34667": {
+      "arxiv_id": "2612.34667",
+      "title": "Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation",
+      "date": "2026-12-24",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.CV",
+      "path": "papers/papers-2026-12-24.json"
     }
   },
-  "last_updated": "2026-12-22T06:49:54.917526+00:00"
+  "last_updated": "2026-12-24T06:28:56.322070+00:00"
 }
