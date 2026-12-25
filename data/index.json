@@ -2564,7 +2564,16 @@
       "is_uav_vln": false,
       "primary_category": "cs.CV",
       "path": "papers/papers-2026-12-24.json"
+    },
+    "2612.40565": {
+      "arxiv_id": "2612.40565",
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "date": "2026-12-25",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.AI",
+      "path": "papers/papers-2026-12-25.json"
     }
   },
-  "last_updated": "2026-12-24T06:28:56.322070+00:00"
+  "last_updated": "2026-12-25T06:01:42.528272+00:00"
 }
