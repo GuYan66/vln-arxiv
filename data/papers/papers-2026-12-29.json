@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-29",
+  "categories": [
+    "cs.CV",
+    "cs.RO",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "query": "(cat:cs.CV OR cat:cs.RO OR cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.MA) AND (abs:\"vision-language navigation\" OR ti:\"vision-language navigation\" OR abs:\"vision and language navigation\" OR ti:\"vision and language navigation\" OR abs:\"vision-and-language navigation\" OR ti:\"vision-and-language navigation\" OR abs:VLN OR ti:VLN OR abs:\"aerial vision-language\" OR ti:\"aerial vision-language\" OR abs:\"aerial navigation\" OR ti:\"aerial navigation\" OR abs:\"drone navigation\" OR ti:\"drone navigation\" OR abs:\"UAV navigation\" OR ti:\"UAV navigation\" OR abs:\"UAV vision-language\" OR ti:\"UAV vision-language\" OR abs:\"embodied navigation\" OR ti:\"embodied navigation\" OR abs:\"language grounded navigation\" OR ti:\"language grounded navigation\" OR abs:\"instruction following navigation\" OR ti:\"instruction following navigation\" OR abs:\"navigation instruction\" OR ti:\"navigation instruction\" OR abs:AerialVLN OR ti:AerialVLN OR abs:CityNav OR ti:CityNav)",
+  "papers": [
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-29T07:11:38.297342+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7f441446ed50>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.44021",
+      "title": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
+      "authors": [
+        "Amirreza Payandeh",
+        "Alexandyr T Card",
+        "Anuj Pokhrel",
+        "Mohammad Safwan Mondal",
+        "Soren Pirk",
+        "Xuesu Xiao"
+      ],
+      "abstract": "Instruction following in embodied navigation requires connecting linguistic intent with visual observations and executable actions through spatial grounding and temporal context. As the robot moves, new observations provide spatial evidence to refine earlier interpretations while preserving spatial references defined relative to the initial observation. This requires revising earlier spatial interpretations rather than simply accumulating observations. We introduce IntentRecall, a navigation framework that couples instruction-conditioned spatial grounding with retrospective memory revision. The model learns spatial features through image-space heatmap supervision and uses these same features to condition a flow-matching action expert for trajectory generation. A pose-aware gated memory uses new visual evidence and relative robot motion to revise historical spatial features anchored to their original observations. A lightweight image encoder processes new observations to provide visual features for memory revision. Current and revised historical features jointly condition subsequent trajectory predictions. With approximately 1B parameters, IntentRecall enables real-time navigation and exceeds the best evaluated baseline's success rate by over 26 percentage points in simulation and 15 in real-world trials.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-27T23:27:49+00:00",
+      "updated": "2026-12-27T23:27:49+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.44021v1",
+      "abs_url": "https://arxiv.org/abs/2612.44021",
+      "matched_keywords": [
+        "embodied navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-29T07:13:40.539463+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7f441430c7d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.42510",
+      "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+      "authors": [
+        "Xiao Liu",
+        "Yifan Du",
+        "Minghui Jia",
+        "Jianghao Leng",
+        "Xiongji Yang",
+        "Jinming Li",
+        "Qiwei Xu",
+        "Senhong Huang",
+        "Guangxu Zhu"
+      ],
+      "abstract": "Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models trained on millions of samples or on closed frontier models hosted in the cloud that prevent onboard deployment. We introduce Narua-0, the first agentic-native navigation model built inside an embodied harness. Inside this harness, Narua-0 plans, observes, and recovers from errors without remote models or dense action prediction, while remaining compact enough for onboard deployment. To collect closed-loop supervision over long routes, we propose Autonomous Rollout with Ground-Truth-Guided Recovery (ARGR), which turns failed rollouts into clean trajectories containing realistic errors and recovery steps. After post-training inside the harness, Narua-0 reaches 71.5% success on R2R-CE and 73.3% on RxR-CE from only 4.3k simulation episodes and 18 H100 GPU-hours, lifting the base model from 9.3% and 10.4%. It outperforms zero-shot closed VLM systems and matches or exceeds large VLAs using $20\\times$ to $200\\times$ less training compute. Trained only in simulation, the frozen model transfers zero-shot to real-world deployment and long-horizon reconstructed scenes. Compact agentic-native models can therefore generalize across scenes and embodiments with far less data.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-26T03:39:37+00:00",
+      "updated": "2026-12-26T03:39:37+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.42510v1",
+      "abs_url": "https://arxiv.org/abs/2612.42510",
+      "matched_keywords": [
+        "Embodied Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-29T07:15:42.781615+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7f441430c190>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.41923",
+      "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+      "authors": [
+        "Chen Zhang",
+        "Runmin Cong",
+        "Boyu Zhou",
+        "Zilong Zhao",
+        "Huihui Bai",
+        "Cong Zhang",
+        "Wei Zhang",
+        "Sam Kwong"
+      ],
+      "abstract": "Aerial object-goal navigation requires unmanned aerial vehicles (UAVs) to autonomously locate and approach specified targets based on semantic descriptions in unknown 3D environments. Although existing methods have sought to improve goal-directed exploration, they still follow a passive perception paradigm of observe-reason-act. However, complex aerial navigation environments often involve variations in target viewpoint, occlusions, and visually similar distractors, making it difficult for UAVs to acquire sufficient visual evidence for reliable decision-making. To address these challenges, we propose A$^3$-Nav, a training-free framework that integrates hierarchical active perception with a coordinated dual-memory mechanism. The framework selectively acquires additional evidence through three complementary mechanisms: Active View Optimization improves environmental visibility during exploration; Active Candidate Disambiguation distinguishes potential targets from visually similar distractors; and Active Task Verification validates target identity and arrival status before termination. In addition, the coordinated dual-memory mechanism retains recent observations, navigation intent, and execution feedback alongside persistent exploration history and candidate evidence, supporting consistent decisions throughout navigation. Experiments on the UAV-ON aerial object-goal navigation benchmark show that, without task-specific training, A$^3$-Nav achieves the highest overall success rate and oracle success rate among the evaluated training-based and training-free baselines, while maintaining competitive path efficiency.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-25T08:15:05+00:00",
+      "updated": "2026-12-25T08:15:05+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.41923v1",
+      "abs_url": "https://arxiv.org/abs/2612.41923",
+      "matched_keywords": [
+        "aerial navigation",
+        "UAV-ON aerial object-goal navigation"
+      ],
+      "is_uav_hint": true,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-25T06:01:42.523050+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7faeab39ee90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.40565",
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "authors": [
+        "Li Wang",
+        "Yi Gao",
+        "Yasin Yazicioglu"
+      ],
+      "abstract": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.RO"
+      ],
+      "published": "2026-12-24T08:22:09+00:00",
+      "updated": "2026-12-24T08:22:09+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.40565v1",
+      "abs_url": "https://arxiv.org/abs/2612.40565",
+      "matched_keywords": [
+        "Embodied navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:06:30.790962+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd0886ee90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.38342",
+      "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+      "authors": [
+        "Alan Liang",
+        "Mengyang Li",
+        "Shengmin Song",
+        "Youquan Liu",
+        "Minghao Wang",
+        "Yu Yang",
+        "Dongyue Lu",
+        "Wei Chow",
+        "Yue Liao",
+        "Lingdong Kong",
+        "Runnan Chen"
+      ],
+      "abstract": "Just as in human social life, most smooth motions along an urban sidewalk are continuous and permissible, while safe conduct hinges on excluding discrete inadmissible actions. Learning those boundaries from demonstrations demands broad coverage of rare encounters, whereas online language agents handle unfamiliar scenes only by consuming inference time while traffic keeps moving. We present Code of Conduct (CoCo), a Code-Only-as-Policy framework in which an offline coding agent revises executable functions via recursive self-improvement to cover both common norms and corner cases. On the street, these discrete skills predict gap occupancy, verify ground support and constrain a continuous planner without online language calls. To test interactive conduct, we introduce CityNav, a shared-clock benchmark covering crowded sidewalks, intersections and shared streets across varied traffic and weather. On CityNav, CoCo achieves 33.60% safe success and outperforms the strongest online vision language agent by 2.10x while using only 27% of its per-step compute. Under sparse goals, CoCo outperforms FlowPilot by 3.73x, and the identical library transfers zero-shot to real reconstructions in ABotN-Bench, where it reaches 89.8% outdoor PointBench success to surpass ABot-N0 and approach ABot-N1. These results establish Code-Only-as-Policy as a more general, interpretable and safer paradigm for embodied urban navigation.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-23T05:06:10+00:00",
+      "updated": "2026-12-23T05:06:10+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.38342v1",
+      "abs_url": "https://arxiv.org/abs/2612.38342",
+      "matched_keywords": [
+        "CityNav"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:08:33.068236+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd08720910>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.38133",
+      "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
+      "authors": [
+        "Seungtae Hong",
+        "Seongjin Yun",
+        "Jeong-Si Kim"
+      ],
+      "abstract": "A streaming vision-language navigation policy can meet its average decision budget yet stall whenever it reconstructs bounded context. ResetGuard's Exact lifecycle reuses visual features by observation identity without retraining. Its Early lifecycle prepares the deterministic reset prefix in isolated future key-value state. Preparation resumes between transformer blocks on the live worker, and only a complete plan matching the reset request activates. Across two official StreamVLN checkpoints and 32- and 64-step resets, both match the actions and generated tokens of full recomputation on common inputs. On a Jetson AGX Orin, the benchmark checkpoint's 32-step reset round trip falls from 2.1 s to 0.51 s. The eight-decision cycle shortens by 21.1% at the deployment ROS boundary and 28.7% at the benchmark request boundary. At an 800 ms decision period, the primary 88-episode closed-loop study records a rise in design-weighted success from 11.31% to 17.46%, with late responses falling from 55.4% to 4.1%. Within each of the three controller settings, Early records the highest or tied-highest success count and the lowest late-response rate. ResetGuard recovers decision time by coordinating predictable reconstruction with live service.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T01:23:05+00:00",
+      "updated": "2026-12-23T01:23:05+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.38133v1",
+      "abs_url": "https://arxiv.org/abs/2612.38133",
+      "matched_keywords": [
+        "Vision-Language Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:10:35.369198+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd087202d0>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.38127",
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "authors": [
+        "Hoseong Kim",
+        "Jay Shim",
+        "Junwon Son",
+        "Rakwon Choi",
+        "Younggi Kim",
+        "Hyungmo Koo",
+        "Seokjun Lee",
+        "Myeongsu Kang",
+        "Areum Kim",
+        "Wonseop Lee"
+      ],
+      "abstract": "In human-aware vision-and-language navigation, an agent must follow route instructions while avoiding people in motion. We separate route interpretation from motion planning. A Qwen3-VL-4B navigator initialized from SimpleVLN proposes short moves. A map executor uses onboard RGB-D and the agent's pose to plan each move with lattice A*, accounting for nearby people and learned collision risk. We train the navigator with rejection-sampling fine-tuning (RFT) and group relative policy optimization (GRPO) with the executor in the loop. On the 300 val_unseen episodes used for model selection, adding only the map executor raised SimpleVLN's local score from 20.58 to 38.57. Our final system scored 45.05. Our team placed fifth in Track 2 on the official test set and passed the organizers' reproducibility check.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-23T01:19:11+00:00",
+      "updated": "2026-12-23T01:19:11+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.38127v1",
+      "abs_url": "https://arxiv.org/abs/2612.38127",
+      "matched_keywords": [
+        "VLN",
+        "vision-and-language navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:12:37.651831+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd08721090>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.37792",
+      "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "authors": [
+        "Jing Zuo",
+        "Hongcan Xiao",
+        "Wanqi Yin",
+        "Beichen Wen",
+        "Oscar Qian",
+        "Liang Pan",
+        "Lei Yang",
+        "Zhongang Cai",
+        "Yonggang Qi"
+      ],
+      "abstract": "Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook their dependence on the same evolving observations and task context. We present NavInOne, an all-in-one agentic navigation framework built around joint supervision of action selection, spatial understanding, goal organization, and completion assessment. These capabilities share a single multimodal model, whose predictions guide subsequent searches through persistent spatial memory and a visual check before each proposed stop is accepted. A runtime harness maintains this memory and task state and executes the model's decisions. For training, we develop NavInOne-Spatial: 19,977 exploration trajectories spanning 212 spatially annotated indoor scenes, paired with five question-answer tasks that connect exploratory behavior with spatial and task-level judgments. On LHPR-VLN, joint training yields 11.40% full-episode success versus 4.39% for separately trained capability-specific models operating within the same harness, a 2.6$\\times$ success rate. NavInOne outperforms the strongest evaluated LHPR-VLN baseline by 6.14% and MOPA by 7.81%-12.57% across four MultiON 2.0 settings. Experiments with larger models and additional training data also yield higher full-episode success. These findings highlight the potential of joint capability learning for long-horizon, multi-goal navigation. Code and data will be released.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-22T19:00:04+00:00",
+      "updated": "2026-12-22T19:00:04+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.37792v1",
+      "abs_url": "https://arxiv.org/abs/2612.37792",
+      "matched_keywords": [
+        "VLN"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:14:39.979926+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd0886ee90>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.37685",
+      "title": "Frontier Models are Strong Closed-Loop Drivers",
+      "authors": [
+        "Liangyu Zhong",
+        "Joachim Sicking",
+        "Yi Wang",
+        "Fabian Hueger",
+        "Hanno Gottschalk"
+      ],
+      "abstract": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific fine-tuning or architectural modifications. Using a natural-language interface that translates visual observations and navigation instructions into target speeds and geometric paths, we evaluate these models on Bench2Drive and Fail2Drive in the CARLA simulator. Our results show that frontier generalist VLMs achieve closed-loop driving performance comparable to the specialist model SimLingo, while demonstrating substantially stronger generalization to novel driving scenarios. We further demonstrate that a representative generalist VLM maintains strong driving performance across changes in scene representation, camera configuration, and image modality, under which SimLingo suffers substantial performance degradation. A detailed analysis of GPT-6.2-Sol reveals significantly stronger collision avoidance than SimLingo, with counterfactual rollouts attributing this advantage primarily to longitudinal decision-making. However, GPT-6.2-Sol frequently fails to complete routes due to prolonged waiting around obstacles and junctions. We show that explicit driving instructions and actor-aware reasoning can mitigate these failures, with improvements observed across GPT and Claude models without additional training. Together, our findings establish frontier generalist VLMs as competitive closed-loop driving agents and highlight their potential for robust, adaptable driving through natural-language interaction.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-22T18:39:32+00:00",
+      "updated": "2026-12-22T18:39:32+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.37685v1",
+      "abs_url": "https://arxiv.org/abs/2612.37685",
+      "matched_keywords": [
+        "navigation instruction"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    },
+    {
+      "summary_cn": "",
+      "highlights": [],
+      "relevance_score": null,
+      "relevance_reason": "",
+      "is_uav_vln": false,
+      "tags": [],
+      "raw_model_output": "",
+      "summarized_at": "2026-12-24T06:16:42.274837+00:00",
+      "summarize_error": "ConnectTimeout: HTTPSConnectionPool(host='ai-api.d-robotics.cc', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai-api.d-robotics.cc', port=443) at 0x7fbd0886fb10>, 'Connection to ai-api.d-robotics.cc timed out. (connect timeout=60)'))",
+      "arxiv_id": "2612.37020",
+      "title": "Situating Memory for Embodied Navigation",
+      "authors": [
+        "Zhaocheng Li",
+        "Mingjian Gao",
+        "Zhenying Zhang",
+        "Yuqian Yuan",
+        "Haoyang Huang",
+        "Juncheng Li",
+        "Siliang Tang",
+        "Yueting Zhuang",
+        "Wenqiao Zhang",
+        "Yingjie Niu",
+        "Chao Li"
+      ],
+      "abstract": "A navigation agent can remember that the microwave is in the kitchen, correctly report that it stands in the hallway, and still take the opening back into the bedroom it has just left. When a memory-equipped agent fails, does it lack knowledge or fail to use it? We introduce SCOPE (Situated Correspondence for Past Experience) to answer this question across 128 tasks in 64 indoor scenes. We vary scene and episode memory with the policy and execution fixed, then supply ground-truth scene knowledge. The agent still fails on 35 tasks. Comparing each failure with the agent's records and independent scene evidence, we trace 24 of the 35 to errors in locating itself or the goal, or in matching remembered places to the current view. A single targeted correction at the diagnosed decision completes 15 of the 35 failed tasks, compared with 5 under matched sham interventions. Ground-truth exit cues at every decision add 19 completions over two runs and make routes more direct even on tasks completed either way. The diagnosis motivates Experience Skeleton Memory (ESM), which helps the agent recognize the way it came. With the same geometric inputs as Mem2Ego, ESM has 13 localization or matching failures, versus 29 for Mem2Ego. On a physical robot, it completes 12 of 20 tasks, versus 8 with structured episode memory, including a return to the office the robot started from.",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-22T13:21:52+00:00",
+      "updated": "2026-12-22T13:21:52+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.37020v1",
+      "abs_url": "https://arxiv.org/abs/2612.37020",
+      "matched_keywords": [
+        "Embodied Navigation"
+      ],
+      "is_uav_hint": false,
+      "fetch_date": "2026-12-29"
+    }
+  ],
+  "summarized_count": 0,
+  "skipped_no_summary": 0
+}

@@ -2573,7 +2573,34 @@
       "is_uav_vln": false,
       "primary_category": "cs.AI",
       "path": "papers/papers-2026-12-25.json"
+    },
+    "2612.44021": {
+      "arxiv_id": "2612.44021",
+      "title": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
+      "date": "2026-12-29",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-29.json"
+    },
+    "2612.42510": {
+      "arxiv_id": "2612.42510",
+      "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+      "date": "2026-12-29",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-29.json"
+    },
+    "2612.41923": {
+      "arxiv_id": "2612.41923",
+      "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+      "date": "2026-12-29",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.AI",
+      "path": "papers/papers-2026-12-29.json"
     }
   },
-  "last_updated": "2026-12-28T06:33:00.007750+00:00"
+  "last_updated": "2026-12-29T07:15:42.786319+00:00"
 }
