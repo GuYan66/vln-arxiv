@@ -2618,7 +2618,34 @@
       "is_uav_vln": false,
       "primary_category": "cs.CL",
       "path": "papers/papers-2026-12-30.json"
+    },
+    "2612.49133": {
+      "arxiv_id": "2612.49133",
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "date": "2026-12-31",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-31.json"
+    },
+    "2612.47997": {
+      "arxiv_id": "2612.47997",
+      "title": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
+      "date": "2026-12-31",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-31.json"
+    },
+    "2612.47515": {
+      "arxiv_id": "2612.47515",
+      "title": "DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy",
+      "date": "2026-12-31",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2026-12-31.json"
     }
   },
-  "last_updated": "2026-12-30T06:31:01.992585+00:00"
+  "last_updated": "2026-12-31T06:27:41.121636+00:00"
 }
