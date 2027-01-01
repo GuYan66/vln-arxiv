@@ -2645,7 +2645,25 @@
       "is_uav_vln": false,
       "primary_category": "cs.RO",
       "path": "papers/papers-2026-12-31.json"
+    },
+    "2612.50583": {
+      "arxiv_id": "2612.50583",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "date": "2027-01-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2027-01-01.json"
+    },
+    "2612.50262": {
+      "arxiv_id": "2612.50262",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "date": "2027-01-01",
+      "relevance_score": null,
+      "is_uav_vln": false,
+      "primary_category": "cs.RO",
+      "path": "papers/papers-2027-01-01.json"
     }
   },
-  "last_updated": "2026-12-31T06:27:41.121636+00:00"
+  "last_updated": "2027-01-01T06:59:01.179726+00:00"
 }
